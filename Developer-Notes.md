@@ -31,7 +31,7 @@ If you are trying to run pyethereum on OS X, please make sure you have the follo
 
 ### How to contribute
 
-We accept pull requests. [Fork](https://github.com/ethereum/pyethereum/fork) the repository and send your PR!
+We accept pull requests. [Fork](https://github.com/ethereumproject/pyethereum/fork) the repository and send your PR!
 
 ### dev_requirements
 
